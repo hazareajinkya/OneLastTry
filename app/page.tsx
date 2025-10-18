@@ -1,4 +1,6 @@
 'use client';
+// Enhanced version with video scroll effect and birthday message reveal
+// This component handles the main page layout with video scroll integration
 import Image from "next/image";
 import Navbar from "../components/Navbar";
 import VideoScroll from "../components/VideoScroll";

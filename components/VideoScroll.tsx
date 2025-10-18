@@ -1,4 +1,6 @@
 "use client";
+// Enhanced video scroll component with smooth interpolation and scroll end detection
+// Handles video playback synchronized with page scroll position
 import { useRef, useEffect, useState } from "react";
 
 interface VideoScrollProps {
