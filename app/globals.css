@@ -24,3 +24,44 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+.scroll-video {
+  width: 100vw !important;
+  height: 100vh !important;
+  object-fit: cover !important;
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  z-index: 1 !important;
+  pointer-events: none !important;
+  background: #000 !important;
+}
+
+.video-bg-wrapper {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  z-index: 1;
+  pointer-events: none;
+}
+
+@media (max-width: 600px) {
+  .scroll-video {
+    position: static;
+    width: 100vw;
+    height: 56vw; /* 16:9 aspect ratio */
+    object-fit: cover;
+    display: block;
+  }
+  .video-bg-wrapper {
+    position: static;
+    width: 100vw;
+    height: 56vw; /* 16:9 aspect ratio */
+    min-height: 200px;
+    max-height: 70vw;
+    overflow: hidden;
+  }
+}
